@@ -185,3 +185,8 @@ quality_report.md
 how_to_use_data.md
 
 をまとめて置く。
+
+Git Hub 常用コマンド
+git add .
+git commit -m "コメント"
+git push
